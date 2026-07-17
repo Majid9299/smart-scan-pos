@@ -1,0 +1,13 @@
+# Backend stays out of this public repo entirely: business logic
+# (revenue-share model, RBAC), WhatsApp session credentials, admin secrets,
+# and the SQLite DB all live there. This repo is frontend-only.
+backend/
+
+# Internal strategy/spec docs — not for the public repo.
+docs/
+
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.DS_Store
